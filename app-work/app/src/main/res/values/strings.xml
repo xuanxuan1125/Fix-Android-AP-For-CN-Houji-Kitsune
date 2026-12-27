@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Houji 6 GHz Wi-Fi</string>
+    <string name="xposed_description">6 GHz Wi-Fi 开启且驱动进入 US 模式时，同步 Android 框架国码。</string>
+</resources>

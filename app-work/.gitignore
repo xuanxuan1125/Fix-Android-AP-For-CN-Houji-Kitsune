@@ -1,0 +1,51 @@
+# ============================================================================
+# 绝对不要提交 —— 反编译产物 / 从设备拉取的厂商私有文件 / 含明文口令的抓取结果
+#
+# .analysis/ 里有：
+#   - miui-wifi-service.jar        （从设备拉出的小米私有 jar，侵权风险）
+#   - jadx-svc/ jadx-out/          （jadx 反编译出的 AOSP / 小米代码）
+#   - recon/18_hostapd_conf.txt    （含热点明文密码与客户端 MAC）
+#   - recon/*.txt, phase4*/        （设备抓取结果，含 SSID / BSSID / MAC）
+#   - tools/                       （Gradle / jadx / SDK 压缩包）
+# ============================================================================
+.analysis/
+
+# ===== Android / Gradle =====
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+local.properties
+
+# ===== IDE =====
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# ===== 本会话工具目录 =====
+.mimocode/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 大型第三方镜像 / 提取产物 —— 绝对不能进仓库 =====
+# 来源: LineageOS fuxi 全量 OTA（2.03 GiB）以及从 payload.bin 解出的分区镜像
+lineage-*.zip
+*.zip
+payload.bin
+*.img
+*.ko
+*.elf
+*.bin

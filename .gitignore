@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+.idea/
+build/
+__pycache__/
+local.properties
+*.apk
+*.idsig
+*.zip
+*.p12
+*.keystore
+*.jks
+*.log
+*.ini
+*.ko

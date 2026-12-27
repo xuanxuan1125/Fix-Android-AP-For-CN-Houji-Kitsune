@@ -1,6 +1,6 @@
 #!/system/bin/sh
 # SPDX-License-Identifier: GPL-3.0-only
-# Exact device, firmware and original driver checks for the Houji port.
+# Exact device, firmware and original driver checks for the Xiaomi 14.
 export PATH=/system/bin:/vendor/bin
 export LC_ALL=C
 
@@ -14,7 +14,7 @@ fail() { printf '%s\n' "$*" >&2; exit 2; }
     [ "$(getprop ro.build.version.incremental)" = OS3.0.302.0.WNCCNXM ] &&
     [ "$(getprop ro.mi.xms.version.incremental)" = C06 ] &&
     [ "$(uname -r)" = 6.1.138-android14-11-g0c3d559bcd85-ab14529422 ] ||
-    fail 'Expected Xiaomi 14 houji, Android 16, HyperOS C06 and the supported kernel.'
+    fail 'Expected Xiaomi 14, Android 16, HyperOS C06 and the supported kernel.'
 case "$(magisk -v)" in
     R6687BB53-kitsune|R6687BB53-kitsune:*) ;;
     *) fail 'This module requires Kitsune Mask R6687BB53-kitsune.' ;;
@@ -38,4 +38,4 @@ for options in /vendor/lib/modules/modules.options /vendor_dlkm/lib/modules/modu
         fail 'An existing driver option prevents a verified stock rollback.'
     fi
 done
-echo 'Verified Xiaomi 14 houji C06 / Kitsune 27001 / original WLAN driver.'
+echo 'Verified Xiaomi 14 C06 / Kitsune 27001 / original WLAN driver.'

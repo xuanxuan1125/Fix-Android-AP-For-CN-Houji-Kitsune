@@ -1,6 +1,6 @@
 id=fabhotspot_houji_v030
-name=Houji 6 GHz Wi-Fi
-version=V0.3.0
-versionCode=300
-author=Batten1226 (upstream), Houji-Kitsune port contributors
-description=6 GHz Wi-Fi switch for Xiaomi 14 houji C06 / Kitsune 27001 / LSPosed. Persists the user's setting across reboot.
+name=小米14 6 GHz Wi-Fi
+version=V0.3.1
+versionCode=301
+author=Batten1226 (upstream), port contributors
+description=适用于小米14 国行 HyperOS C06、Kitsune Mask 27001 和 LSPosed 的 6 GHz Wi-Fi 开关。开机恢复已保存的设置。

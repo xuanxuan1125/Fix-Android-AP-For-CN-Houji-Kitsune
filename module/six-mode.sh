@@ -1,6 +1,6 @@
 #!/system/bin/sh
 # SPDX-License-Identifier: GPL-3.0-only
-# Opt-in runtime port of Batten1226's US argument for the original houji driver.
+# Opt-in runtime port of Batten1226's US argument for the original Xiaomi 14 driver.
 set -o pipefail
 export PATH=/system/bin:/vendor/bin
 export LC_ALL=C

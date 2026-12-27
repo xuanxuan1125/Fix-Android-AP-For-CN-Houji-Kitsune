@@ -1,6 +1,6 @@
-# V0.3.0 APK build
+# V0.3.1 APK build
 
-The APK is a station Wi-Fi control for Xiaomi 14 houji. It uses one switch to set the backend's persisted preference and displays the reported hardware state separately. The launcher invokes `/data/adb/modules/fabhotspot_houji_v030/six-mode.sh status|enable|disable` through Kitsune `su`. The module owns all Wi-Fi driver operations. The APK provides no SoftAP controls.
+The APK is a station Wi-Fi control for Xiaomi 14. It uses one switch to set the backend's persisted preference and displays the reported hardware state separately. The launcher invokes `/data/adb/modules/fabhotspot_houji_v030/six-mode.sh status|enable|disable` through Kitsune `su`. The module owns all Wi-Fi driver operations. The APK provides no SoftAP controls.
 
 The LSPosed legacy entry `dev.fabhotspot.probe.xposed.FabHotspotModule` is scoped to System Framework. Its framework hook applies `US` only while the module reports `debug.fabhotspot.houji.six=active`. The readiness marker is `FabHotspotHoujiSix: 6 GHz country hook attached`.
 
@@ -20,4 +20,4 @@ gradle --offline -PxposedApiJar=C:/path/to/xposed-api-82.jar :app:testReleaseUni
 
 Sign `app/build/outputs/apk/release/app-release-unsigned.apk` with Android SDK Build Tools `apksigner`. The delivered APK is signed using the retained project development key. The source distribution contains no private signing key.
 
-Package `dev.fabhotspot.houji.six`, version `0.3.0` (300), minimum and target SDK 36.
+Package `dev.fabhotspot.houji.six`, version `0.3.1` (301), minimum and target SDK 36.

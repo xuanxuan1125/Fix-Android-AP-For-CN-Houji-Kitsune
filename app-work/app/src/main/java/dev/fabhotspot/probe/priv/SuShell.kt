@@ -75,7 +75,7 @@ object SuShell {
             val code = process.exitValue()
             val mode = parseModeStatus(output.toString())
             val error = when {
-                code == 127 && mode == null -> "未找到 V0.3.0 Kitsune 模块，请检查安装及重启状态。"
+                code == 127 && mode == null -> "未找到「小米14 6 GHz Wi-Fi」模块，请检查 Kitsune 安装及重启状态。"
                 mode != null && mode.state == RadioState.ERROR -> null
                 code != 0 -> "模块命令失败（退出码 $code），请检查 Root 授权及模块状态。"
                 mode == null -> "未收到有效的模块状态，请重新读取。"

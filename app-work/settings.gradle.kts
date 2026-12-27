@@ -8,5 +8,5 @@ dependencyResolutionManagement {
     repositories { google(); mavenCentral() }
 }
 
-rootProject.name = "fab-hotspot-houji"
+rootProject.name = "fab-hotspot-xiaomi14"
 include(":app")
